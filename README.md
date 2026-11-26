@@ -7,11 +7,9 @@
 
 - 🌱 I’m currently learning **React, ASP.NET, ASP.NET CORE, JS**
 
-- 💬 Ask me about **Nothing**
+- 💬 Ask me about **React, JS**
 
 - 📫 How to reach me **dhokiyajenil@gmail.com**
-
-- 📄 Know about my experiences [i don't have experience](i don't have experience)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
